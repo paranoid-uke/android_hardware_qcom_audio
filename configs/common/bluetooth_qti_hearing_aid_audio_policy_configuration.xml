@@ -17,6 +17,14 @@
      limitations under the License.
 -->
 
+<!--
+ **
+ *Changes from Qualcomm Innovation Center, Inc. are provided under the following license:
+ *Copyright (c) 2024 Qualcomm Innovation Center, Inc. All rights reserved.
+ *SPDX-License-Identifier: BSD-3-Clause-Clear
+ */
+ -->
+
 <!-- Bluetooth Audio HAL Audio Policy Configuration file -->
 <module name="bluetooth_qti" halVersion="2.0">
     <mixPorts>
